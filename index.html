@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saylani IT Courses</title>
+  <meta name="description" content="Enroll in Website Development, Graphic Design, and Artificial Intelligence courses at Saylani IT Courses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/906/906175.png" />
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    .glass { background: rgba(255,255,255,0.08); backdrop-filter: blur(12px); }
+    .card { box-shadow: 0 10px 25px rgba(0,0,0,.08); }
+    /* Simple fade-in */
+    .fade-in { opacity: 0; transform: translateY(8px); animation: fadeIn .7s ease forwards; }
+    @keyframes fadeIn { to { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-blue-600 text-white font-black">IT</span>
+        <div class="leading-tight">
+          <div class="font-extrabold text-lg">Saylani IT Courses</div>
+          <div class="text-xs text-slate-500 -mt-1">Learn • Build • Grow</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#courses" class="hover:text-blue-600">Courses</a>
+        <a href="#why" class="hover:text-blue-600">Why Us</a>
+        <a href="#register" class="hover:text-blue-600">Register</a>
+        <a href="#faq" class="hover:text-blue-600">FAQ</a>
+      </nav>
+      <a href="#register" class="hidden md:inline-flex px-4 py-2 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700 transition">Enroll Now</a>
+      <button id="menuBtn" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl border border-slate-200"><span>☰</span></button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white">
+      <nav class="px-4 py-3 flex flex-col gap-3 text-sm font-medium">
+        <a href="#courses" class="hover:text-blue-600">Courses</a>
+        <a href="#why" class="hover:text-blue-600">Why Us</a>
+        <a href="#register" class="hover:text-blue-600">Register</a>
+        <a href="#faq" class="hover:text-blue-600">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1920&auto=format&fit=crop" alt="students learning" class="h-full w-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-b from-slate-900/70 via-slate-900/50 to-slate-900/70"></div>
+    </div>
+    <div class="relative mx-auto max-w-7xl px-4 py-24 md:py-32 text-white">
+      <div class="max-w-3xl fade-in">
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Launch Your Tech Career with <span class="text-blue-300">Saylani IT Courses</span></h1>
+        <p class="mt-4 text-slate-200 md:text-lg">Hands-on training in Website Development, Graphic Design, and Artificial Intelligence. Learn from industry mentors and build real projects.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#register" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 font-semibold">Register Now</a>
+          <a href="#courses" class="px-5 py-3 rounded-xl glass border border-white/15">Explore Courses</a>
+        </div>
+        <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+          <div class="glass rounded-2xl p-4"><div class="text-2xl font-extrabold">3</div><div class="text-xs uppercase tracking-wide text-slate-300">Programs</div></div>
+          <div class="glass rounded-2xl p-4"><div class="text-2xl font-extrabold">100% </div><div class="text-xs uppercase tracking-wide text-slate-300">Project Based</div></div>
+          <div class="glass rounded-2xl p-4"><div class="text-2xl font-extrabold">Mentor</div><div class="text-xs uppercase tracking-wide text-slate-300">Support</div></div>
+          <div class="glass rounded-2xl p-4"><div class="text-2xl font-extrabold">Flexible</div><div class="text-xs uppercase tracking-wide text-slate-300">Timings</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses" class="mx-auto max-w-7xl px-4 py-16">
+    <div class="text-center mb-10">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Our Top Courses</h2>
+      <p class="text-slate-600 mt-2">Carefully designed curricula to take you from beginner to job-ready.</p>
+    </div>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Web Dev -->
+      <div class="card rounded-2xl overflow-hidden bg-white">
+        <img class="h-40 w-full object-cover" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20221222184908/web-development1.png" alt="Website Development"/>
+        <div class="p-5">
+          <h3 class="font-bold text-lg">Website Development</h3>
+          <p class="text-slate-600 mt-1">HTML, CSS, JavaScript, responsive design, Git & deployment.</p>
+          <ul class="mt-3 text-sm text-slate-600 list-disc list-inside space-y-1">
+            <li>Build 5+ modern websites</li>
+            <li>Version control with GitHub</li>
+            <li>Hosting on Netlify/Vercel</li>
+          </ul>
+          <div class="mt-5 flex items-center justify-between">
+            <span class="text-sm font-semibold px-3 py-1 rounded-full bg-blue-50 text-blue-700">8 Weeks</span>
+            <a href="#register" class="text-blue-700 font-semibold hover:underline">Enroll →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Graphic Design -->
+      <div class="card rounded-2xl overflow-hidden bg-white">
+        <img class="h-40 w-full object-cover" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop" alt="Graphic Design"/>
+        <div class="p-5">
+          <h3 class="font-bold text-lg">Graphic Design</h3>
+          <p class="text-slate-600 mt-1">Photoshop, Illustrator, brand identity, social media creatives.</p>
+          <ul class="mt-3 text-sm text-slate-600 list-disc list-inside space-y-1">
+            <li>Logo & brand style guides</li>
+            <li>Posters, flyers, thumbnails</li>
+            <li>Portfolio-ready projects</li>
+          </ul>
+          <div class="mt-5 flex items-center justify-between">
+            <span class="text-sm font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700">6 Weeks</span>
+            <a href="#register" class="text-blue-700 font-semibold hover:underline">Enroll →</a>
+          </div>
+        </div>
+      </div>
+      <!-- AI -->
+      <div class="card rounded-2xl overflow-hidden bg-white">
+        <img class="h-40 w-full object-cover" src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="Artificial Intelligence"/>
+        <div class="p-5">
+          <h3 class="font-bold text-lg">Artificial Intelligence</h3>
+          <p class="text-slate-600 mt-1">AI basics, Python, ML concepts, practical mini projects.</p>
+          <ul class="mt-3 text-sm text-slate-600 list-disc list-inside space-y-1">
+            <li>Intro to Python & NumPy</li>
+            <li>ML problem framing</li>
+            <li>AI tools for productivity</li>
+          </ul>
+          <div class="mt-5 flex items-center justify-between">
+            <span class="text-sm font-semibold px-3 py-1 rounded-full bg-violet-50 text-violet-700">8 Weeks</span>
+            <a href="#register" class="text-blue-700 font-semibold hover:underline">Enroll →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US / FEATURES -->
+  <section id="why" class="bg-white border-y border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-extrabold">Why Choose Saylani IT Courses?</h2>
+          <p class="mt-3 text-slate-600">We focus on real-world skills with mentorship and a portfolio-first approach so you can land internships and junior roles faster.</p>
+          <div class="mt-6 grid grid-cols-2 gap-4">
+            <div class="card rounded-2xl p-5 bg-slate-50">
+              <div class="text-2xl">🎯</div>
+              <div class="font-semibold mt-2">Outcome Driven</div>
+              <div class="text-sm text-slate-600">Clear milestones, weekly projects, and feedback.</div>
+            </div>
+            <div class="card rounded-2xl p-5 bg-slate-50">
+              <div class="text-2xl">👩‍🏫</div>
+              <div class="font-semibold mt-2">Mentor Support</div>
+              <div class="text-sm text-slate-600">Live Q&A and code/design reviews.</div>
+            </div>
+            <div class="card rounded-2xl p-5 bg-slate-50">
+              <div class="text-2xl">🧰</div>
+              <div class="font-semibold mt-2">Tooling</div>
+              <div class="text-sm text-slate-600">Git, Figma, VS Code, Notion templates.</div>
+            </div>
+            <div class="card rounded-2xl p-5 bg-slate-50">
+              <div class="text-2xl">💼</div>
+              <div class="font-semibold mt-2">Career Help</div>
+              <div class="text-sm text-slate-600">Resume, portfolio, mock interviews.</div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <img class="rounded-3xl w-full h-80 object-cover" src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1600&auto=format&fit=crop" alt="students collaborating" />
+          <div class="absolute -bottom-6 -right-6 bg-blue-600 text-white rounded-3xl p-5 shadow-xl">
+            <div class="text-3xl font-extrabold">500+</div>
+            <div class="text-sm">Learners Trained</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTRATION FORM -->
+  <section id="register" class="mx-auto max-w-7xl px-4 py-16">
+    <div class="text-center mb-10">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Register for a Course</h2>
+      <p class="text-slate-600 mt-2">Fill the form to secure your seat. You will also receive course details via email.</p>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-8 items-start">
+      <div class="lg:col-span-2 card rounded-2xl bg-white p-6">
+        <form id="enrollForm" class="grid sm:grid-cols-2 gap-4">
+          <div class="sm:col-span-2">
+            <label class="block text-sm font-semibold mb-1" for="fullName">Full Name</label>
+            <input id="fullName" type="text" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="e.g., Muhammad Ali" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-1" for="email">Email</label>
+            <input id="email" type="email" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="you@example.com" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-1" for="phone">Phone</label>
+            <input id="phone" type="tel" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="03xx-xxxxxxx" />
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-sm font-semibold mb-1" for="course">Select Course</label>
+            <select id="course" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600">
+              <option value="">-- Choose a Course --</option>
+              <option>Website Development</option>
+              <option>Graphic Design</option>
+              <option>Artificial Intelligence</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <button id="submitBtn" class="w-full rounded-xl bg-blue-600 text-white font-semibold px-4 py-3 hover:bg-blue-700 transition">Submit Registration</button>
+          </div>
+        </form>
+        <p id="formNote" class="text-xs text-slate-500 mt-3">By submitting, you agree to our terms and consent to be contacted regarding your enrollment.</p>
+      </div>
+
+      <aside class="card rounded-2xl bg-gradient-to-br from-blue-600 to-blue-700 text-white p-6">
+        <h3 class="font-bold text-xl">What you'll get</h3>
+        <ul class="mt-3 space-y-2 text-blue-50">
+          <li>✔ Certificate upon completion</li>
+          <li>✔ Access to recorded sessions</li>
+          <li>✔ Project reviews & feedback</li>
+          <li>✔ Internship recommendations</li>
+        </ul>
+        <div class="mt-6 rounded-2xl bg-white/10 p-4">
+          <div class="text-sm text-blue-100">Need help?</div>
+          <div class="font-semibold">support@saylani-it-courses.edu</div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 hidden z-50">
+      <div class="rounded-2xl bg-white shadow-2xl px-5 py-3 border border-slate-200">
+        <span id="toastMsg" class="text-sm font-semibold text-slate-800">Submitting...</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl md:text-3xl font-extrabold">Frequently Asked Questions</h2>
+        <p class="text-slate-600 mt-2">Quick answers to common questions.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <details class="card bg-slate-50 rounded-2xl p-5">
+          <summary class="font-semibold cursor-pointer">Do I need prior experience?</summary>
+          <p class="mt-2 text-slate-600">No. Our programs start from basics and progressively move to advanced topics.</p>
+        </details>
+        <details class="card bg-slate-50 rounded-2xl p-5">
+          <summary class="font-semibold cursor-pointer">Are classes online or onsite?</summary>
+          <p class="mt-2 text-slate-600">We offer both. Choose your preference during orientation.</p>
+        </details>
+        <details class="card bg-slate-50 rounded-2xl p-5">
+          <summary class="font-semibold cursor-pointer">Will I get recordings?</summary>
+          <p class="mt-2 text-slate-600">Yes, all sessions are recorded and shared with enrolled students.</p>
+        </details>
+        <details class="card bg-slate-50 rounded-2xl p-5">
+          <summary class="font-semibold cursor-pointer">What is the fee?</summary>
+          <p class="mt-2 text-slate-600">We keep fees affordable. Details are shared after registration.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-12 grid md:grid-cols-3 gap-8">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-blue-600 text-white font-black">IT</span>
+          <span class="font-extrabold">Saylani IT Courses</span>
+        </div>
+        <p class="mt-3 text-sm text-slate-400">Empowering students with practical tech skills to build careers and communities.</p>
+      </div>
+      <div>
+        <div class="font-semibold mb-2">Quick Links</div>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#courses" class="hover:text-white">Courses</a></li>
+          <li><a href="#register" class="hover:text-white">Register</a></li>
+          <li><a href="#faq" class="hover:text-white">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold mb-2">Contact</div>
+        <ul class="space-y-2 text-sm">
+          <li>Email: support@saylani-it-courses.edu</li>
+          <li>WhatsApp: +92 3xx xxx xxxx</li>
+          <li>Karachi, Pakistan</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 py-4 text-center text-xs text-slate-500">© <span id="year"></span> Saylani IT Courses. All rights reserved.</div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script>
+    // === 1) Mobile menu toggle ===
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // === 2) Dynamic year ===
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // === 3) Google Sheets Integration (Apps Script) ===
+    // Replace with your Apps Script deployment URL
+    const scriptURL = "YOUR_Ghttps://script.google.com/macros/s/AKfycbyolOKDsNDHUasstTx5o23AKfCPXNtW3nY1lxa7XCYExfPch7QPrza5ImRcgYBogDMFRQ/exec"; // ← paste your Web App URL here
+
+    const form = document.getElementById('enrollForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toastMsg');
+
+    function showToast(message) {
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2500);
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      // Basic validation
+      const name = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const course = document.getElementById('course').value;
+
+      if(!name || !email || !phone || !course) {
+        showToast('Please fill all fields.');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+      showToast('Submitting your registration...');
+
+      const payload = { name, email, phone, course };
+
+      try {
+        // Using no-cors to avoid CORS blocks; response is opaque but write will succeed
+        await fetch(scriptURL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        showToast('✅ Registered! Check your email for details.');
+        form.reset();
+      } catch (err) {
+        console.error(err);
+        showToast('❌ Error submitting. Please try again.');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Submit Registration';
+      }
+    });
+  </script>
+</body>
+<script type="text/javascript">
+    (function(d, m){
+        var kommunicateSettings = 
+            {"appId":"1e059a7653bde0d46553e723562e03548","popupWidget":true,"automaticChatOpenOnNavigation":true};
+        var s = document.createElement("script"); s.type = "text/javascript"; s.async = true;
+        s.src = "https://widget.kommunicate.io/v2/kommunicate.app";
+        var h = document.getElementsByTagName("head")[0]; h.appendChild(s);
+        window.kommunicate = m; m._globals = kommunicateSettings;
+    })(document, window.kommunicate || {});
+/* NOTE : Use web server to view HTML files as real-time update will not work if you directly open the HTML file in the browser. */
+</script>
+</html>
